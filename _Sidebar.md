@@ -4,5 +4,5 @@
 - [[Documentation]]
  - [[Create New Release]]
  - [[Add New Translation]]
- - [[Launcher (General) Test Plan|launcher-test-plan]]
- - [[Launcher (Settings) Test Plan|settings-test-plan]]
+ - [[Launcher Test Plan|launcher-test-plan]]
+ - [[Settings Test Plan|settings-test-plan]]
