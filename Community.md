@@ -17,7 +17,7 @@ The *Terasology Forum* is the main place for discussions. In particular, the [Te
 Join the `#terasology` on Freenode and chat with us. You can even use [Freenode's webchat service](webchat.freenode.net) without the need to install anything on your computer/tablet/phone.
 
 ### Social Networks
-[twitter](https://twitter.com/Terasology) &mdash; [facebook](https://www.facebook.com/Terasology) &mdash; [google+](https://plus.google.com/b/103835217961917018533/103835217961917018533) &mdash; [reddit](http://www.reddit.com/r/Terasology)
+[twitter](https://twitter.com/Terasology) &mdash; [facebook](https://www.facebook.com/Terasology) &mdash; [reddit](http://www.reddit.com/r/Terasology)
 
 **Terasology** and the MovingBlocks team is present in nearly the complete round-up of social networks. Follow/friend us wherever you want, chat with us and tell the world.
 
